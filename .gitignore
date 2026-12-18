@@ -1,0 +1,10 @@
+# Data (too large for git; see README)
+*.csv
+training_data.jsonl
+
+# Training outputs
+marv-qwen2.5-1.5b-lora/
+marv-lora-adapter/
+
+.ipynb_checkpoints/
+__pycache__/
